@@ -1,16 +1,16 @@
 Hello, are you translating a theme to another language? Reading this might help you. Here's a resume about what I'm going to talk about:
 
-* Where are language files stored
+* [Where are language files stored](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#where-are-language-files-stored)
 
-* Fallback
+* [Fallback](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#fallback)
 
-* Starting a translation
+* [Starting a translation](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#starting-a-translation)
 
-  * What you should translate
+  * [What you should translate](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#what-you-should-translate)
 
-* Text Context
+* [Text Context](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#text-context)
 
-* Community Translations for SoundWaves (5.3 main theme)
+* [Community Translations for SoundWaves (5.3 main theme)](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes#community-translations-for-soundwaves-53-main-theme)
 
 ## Where are language files stored.
 
