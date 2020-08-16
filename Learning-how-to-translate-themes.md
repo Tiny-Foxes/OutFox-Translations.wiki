@@ -82,4 +82,4 @@ People are already helping with translations for the new SoundWaves theme for 5.
 
 ° [Portuguese-Brazilian](https://github.com/Tiny-Foxes/OutfoxPTBR) - Done by [zerinho6](https://discourse.projectmoon.dance/u/zerinho6/summary), [SHRMP0](https://discourse.projectmoon.dance/u/shrmp0/summary) and [SheepyChris](https://github.com/SheepyChris)
 
-° [German](https://discourse.projectmoon.dance/t/japanese-localization-thread/35?u=zerinho6) - Done by [DanielRotwind](https://github.com/DanielRotwind)
+° [German](https://github.com/Tiny-Foxes/OutFox-DE) - Done by [DanielRotwind](https://github.com/DanielRotwind)
