@@ -56,6 +56,7 @@ Another special string is ``\n``, it means new line, for example:
 ``First Line\nSecondLine`` would result in:
 
 First Line
+
 Second Line
 
 Here's a example in action from fallback/en.ini
