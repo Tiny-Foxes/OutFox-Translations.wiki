@@ -63,8 +63,6 @@ Here's a example in action from fallback/en.ini
 
 ![](https://discourse.projectmoon.dance/uploads/default/original/1X/df982b2838534a6459c7313f5c01c649308e7609.png)
 
-On that line you can see that we can use more than one new line at the same time, if you want to find that string, it's on fallback/en.ini on line 1518
-
 ## Text Context
 
 You might also translate the theme in the view from someone that has never played the game and someone that played the game for ages, someone that just starts playing the game might not understand what are "holds" when translated to your language, but if it was named "holds" the user would know that it's the literal name of the thing and not something that should make sense in your language.
@@ -73,14 +71,24 @@ Another hard example are steps, in stepmania, there are 2 kinds of steps, the on
 
 I hope that this helps you to translate your favorite theme to your language so more people can come and play the game or with the theme. Thank you for reading and I wish you a nice day.
 
-## Community Translations for SoundWaves (5.3 main theme)
+## Community Translations for SoundWaves (5.3 main theme before Alpha V)
 
 People are already helping with translations for the new SoundWaves theme for 5.3, and one of those requested for the mention of those projects so more people can see and maybe help.
 
-° [Polish](https://discourse.projectmoon.dance/t/polish-localization-thread/32?u=zerinho6) - Done by [MoNeko](https://discourse.projectmoon.dance/u/moneko/summary)
+° [Polish](https://github.com/Tiny-Foxes/OutFox-PL) - Done by [MoNeko](https://github.com/JustMoneko)
 
-° [Japanese](https://discourse.projectmoon.dance/t/japanese-localization-thread/35?u=zerinho6) - Done by [はぬべき(hanubeki)](https://discourse.projectmoon.dance/u/hanubeki)
+° [Japanese](https://github.com/Tiny-Foxes/OutFox-ja) - Done by [はぬべき(hanubeki)](https://github.com/hanubeki)
 
-° [Portuguese-Brazilian](https://github.com/Tiny-Foxes/OutfoxPTBR) - Done by [zerinho6](https://discourse.projectmoon.dance/u/zerinho6/summary), [SHRMP0](https://discourse.projectmoon.dance/u/shrmp0/summary) and [SheepyChris](https://github.com/SheepyChris)
+° [Portuguese-Brazilian](https://github.com/Tiny-Foxes/OutfoxPTBR) - Done by [zerinho6](https://github.com/moruzerinho6), [SHRMP0](https://github.com/SHRMP0) and [SheepyChris](https://github.com/SheepyChris)
 
 ° [German](https://github.com/Tiny-Foxes/OutFox-DE) - Done by [DanielRotwind](https://github.com/DanielRotwind)
+
+° [Hebrew](https://github.com/Tiny-Foxes/OutFox-he) - Done by [Snil4](https://github.com/snil4)
+
+° [French](https://github.com/Tiny-Foxes/Outfox-fr) - Done by [Ksempac](https://github.com/Ksempac) and [Kaede573](https://github.com/Kaede573)
+
+° [Español](https://github.com/Tiny-Foxes/OutFox-es) - Done by [JoseVarelaP](https://github.com/JoseVarelaP)
+
+° [Hungarian](https://github.com/Tiny-Foxes/OutFox-hu) - Done by [KaZo75](https://github.com/Tiny-Foxes/OutFox-hu)
+
+° [Italian](https://github.com/Tiny-Foxes/OutFox-IT) - Done by [Gabrimax](https://github.com/Gabrimax98)

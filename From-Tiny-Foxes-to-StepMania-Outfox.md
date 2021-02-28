@@ -38,7 +38,7 @@ Recommended MIT or Apache License 2.0, repositories with MIT might, in later sta
 If you're using Apache License 2.0, you can include this notice **at the end of the file**
 
 ```
-Copyright 2020 Tiny-Foxes
+Copyright 2021 Tiny-Foxes
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
