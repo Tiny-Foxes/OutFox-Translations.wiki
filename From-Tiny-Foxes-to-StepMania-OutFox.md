@@ -8,11 +8,11 @@ _"-COUNTRY" should only be added in special cases (example: there's Portuguese f
 
 The description of the repository should be: 
 
-"[Language Name] ([languageFileName]) Translation for StepMania 5.3 "Outfox""
+"[Language Name] ([languageFileName]) Translation for Project OutFox""
 
 Here's an example:
 
-![](https://cdn.discordapp.com/attachments/499671331021914132/750560824183226398/unknown.png)
+![](https://cdn.discordapp.com/attachments/688182781263609868/819297063984562186/unknown.png)
 
 ### Repository Format
 

@@ -67,7 +67,7 @@ Another hard example are steps: in StepMania, there are 2 kinds of steps. The on
 
 I hope that this helps you to translate your favorite theme to your language so more people can come and play the game with it. Thank you for reading and have a nice day.
 
-## Community Translations for SoundWaves (SM 5.3 default until Alpha V)
+## Community Translations for SoundWaves (OutFox default until Alpha V)
 
 Many folks are already helping translate the new SoundWaves theme for various languages. As requested by one of our translators, we'll mention those projects below in order to give them some visibility and encourage more people to join and help.
 
