@@ -1,6 +1,6 @@
 # Welcome to the OutFox-Translations wiki!
 
-
+Most contents of this wiki have been moved/updated in [OutFox Official Wiki](https://outfox.wiki/#/), don't expect modern information about this wiki as it's being preserved for historical porpuses.
 ### [Learn how to translate themes](https://github.com/Tiny-Foxes/OutFox-Translations/wiki/Learning-how-to-translate-themes)
 
 This tutorial explains how you can quickly start your translation. It also applies for any version of StepMania 5.X.
